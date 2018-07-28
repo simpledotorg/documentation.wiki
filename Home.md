@@ -2,6 +2,6 @@ Welcome to the documentation wiki!
 
 Index
 
-* Acronyms & Glossary
+* Glossary
 
 * How We Use Pivotal Tracker
