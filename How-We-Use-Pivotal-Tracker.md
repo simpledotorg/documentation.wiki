@@ -11,18 +11,18 @@
 
 ### Deliver
 - Click on "Deliver" when the PR is reviewed _and_ merged to staging
-- [Design] Click on "Deliver" when the designs have been reviewed, and only minor changes (example: copy changes) are expected
+- [Design] Click on "Deliver" when the designs have been reviewed
 
 ### Accept
 - Click on "Accept" if QA passed on the staging app
 - This indicates that the story is ready for production
-- [Design] Click on "Accept" when the designs have been fully approved including copy changes
+- [Design] Engineer to click on "Accept" when the designs can be implemented
 
 ### Reject
 - Click on "Reject" if QA failed on the staging app 
-- Explain why QA failed in the Activity section
+- Explain why QA failed
 - This needs to be fixed and QA'd before it is ready to be pushed to prod
-- [Design] Click on "Reject" if a major change needs to be made in the design for a story
+- [Design] Engineer to click on "Reject" if the design cannot be implemented; explain why 
 
 ### Restart
 - Story was "Reject"ed on QA
