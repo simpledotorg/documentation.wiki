@@ -1,3 +1,35 @@
+## Definitions
+
+### Epic
+- Epics capture high level goals associated with a feature
+
+### Feature/Story
+- An epic are broken down into concrete, independent units called stories
+- Stories are typically estimated (1 = low complexity, 2 = medium complexity, 3 = high complexity) before are begun
+
+### Chore
+- A purely technical task that does not add demonstrable value to any user of the system
+
+### Bug
+- A feature in production but does not function as expected
+
+### Icebox
+- The Icebox contains a list of all features/stories, chores and bugs
+
+### Backlog
+- The Backlog represents a prioritised list of stories planned to be worked on in the upcoming weeks
+
+### Current Iteration
+- The Current Iteration represents a prioritised list of stories to be worked on during the current iteration (1 week)
+
+### Blocker
+- A question (relating to a story) that needs to be answered before that story can be worked on
+- A dependency where another story needs to be completed before a story can be worked on
+
+### Release
+- A release marker in the backlog represents one version of that milestone to be delivered
+
+
 ## Status of cards and corresponding definitions
 
 ### Start
