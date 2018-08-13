@@ -1,9 +1,1 @@
-Welcome to the documentation wiki!
-
-Index
-
-* Acronyms
-
-* Glossary
-
-* How We Use Pivotal Tracker
+Welcome to the simple.org documentation wiki! This wiki helps you understand the definitions and terms that you'll while going through the code, issues and documentation on this project.
