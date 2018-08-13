@@ -32,6 +32,8 @@
 
 ## Status of cards and corresponding definitions
 
+https://github.com/simpledotorg/documentation/blob/master/pivotal%20definitions.jpg
+
 ### Start
 - Click on "Start" when you start working on a story
 - [Design] Click on "Start" when you start working on the design for a story
