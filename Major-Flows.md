@@ -1,8 +1,14 @@
-![nurse self registration v2](https://raw.githubusercontent.com/simpledotorg/documentation/master/simple.org%20major%20flows/nurse%20self%20registration%20v2.jpg)
+![nurse self-registration](https://raw.githubusercontent.com/simpledotorg/documentation/master/simple.org%20major%20flows/self-registration.jpg)
 
-![reset/forgot pin v2](https://raw.githubusercontent.com/simpledotorg/documentation/master/simple.org%20major%20flows/reset%3Aforgot%20pin%20v2.jpg)
+![unlock app](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/unlock.jpg)
 
-![login/logout v2](https://raw.githubusercontent.com/simpledotorg/documentation/master/simple.org%20major%20flows/login%3Alogout%20v2.jpg)
+![login from new device](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/login%20from%20new%20device.jpg)
+
+![reset pin](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/reset%20pin.jpg)
+
+![overdue list](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/overdue%20list.jpg)
+
+
 
 
 
