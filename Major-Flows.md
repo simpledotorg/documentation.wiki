@@ -4,7 +4,7 @@
 
 ![login from new device](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/login%20from%20new%20device.jpg)
 
-![reset pin](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/reset%20pin.jpg)
+![forgot pin](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/forgot%20pin.jpg)
 
 ![overdue list](https://github.com/simpledotorg/documentation/blob/master/simple.org%20major%20flows/overdue%20list.jpg)
 
