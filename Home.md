@@ -7,6 +7,6 @@
 - [Major User and System Flows](https://github.com/simpledotorg/documentation/wiki/Major-Flows)
 
 ## Guides
-### Audit Logs
-- Answering ["What users have accessed Patient X?"](https://github.com/simpledotorg/documentation/wiki/Auditing---Users-who-have-accessed-a-certain-patient)
-- Answering ["What patients did User Y access?"](https://github.com/simpledotorg/documentation/wiki/Auditing-patient-details-accessed-by-a-certain-user)
+- Audit Logs
+   - ["What users have accessed Patient X?"](https://github.com/simpledotorg/documentation/wiki/Auditing---Users-who-have-accessed-a-certain-patient)
+   - ["What patients did User Y access?"](https://github.com/simpledotorg/documentation/wiki/Auditing-patient-details-accessed-by-a-certain-user)
