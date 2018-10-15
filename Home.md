@@ -2,7 +2,7 @@
 - [Acronyms](https://github.com/simpledotorg/documentation/wiki/Acronyms)
 - [Glossary](https://github.com/simpledotorg/documentation/wiki/Glossary)
 - [How we use Pivotal Tracker](https://github.com/simpledotorg/documentation/wiki/How-We-Use-Pivotal-Tracker)
-- [How we handle bugs during field tests Pivotal Tracker](https://github.com/simpledotorg/documentation/wiki/How-We-Handle-Bugs-During-Field-Tests)
+- [How we handle bugs during field tests](https://github.com/simpledotorg/documentation/wiki/How-We-Handle-Bugs-During-Field-Tests)
 
 # System Design
 - [Major User and System Flows](https://github.com/simpledotorg/documentation/wiki/Major-Flows)
