@@ -5,7 +5,7 @@
 - [How we handle bugs during field tests](https://github.com/simpledotorg/documentation/wiki/How-We-Handle-Bugs-During-Field-Tests)
 
 # System Design
-- [Major User and System Flows](https://github.com/simpledotorg/documentation/wiki/Major-Flows)
+- [Major user and system flows](https://github.com/simpledotorg/documentation/wiki/Major-Flows)
 
 ## Guides
 - Audit Logs
