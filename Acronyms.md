@@ -3,6 +3,7 @@
 | CHC         | Community Health Centre
 | CVHO        | Cardio Vascular Health Officer
 | ICMR        | Indian Council of Medical Research
+| IHCI        | Indian Hypertension Control Initiative 
 | IHMI        | Indian Hypertension Management Initiative 
 | IPM         | Iteration Planning Meeting
 | PHC         | Primary Health Center
