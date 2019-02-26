@@ -1,6 +1,6 @@
 | Term                      | Description                                                     |
 | -----------               | ----------------------------------------------------------------|
-| **Admin**                 | Role with access to the back-end <br> Can create Facility <br> Can create Nurse login <br> (Nurse can be linked to multiple Facilities) <br> _Roles:_ <br> - Owner: the tech team <br> - Organization Owner: Has Owner privileges for an Organization <br> - Supervisor: CVHO / STS (registration approvals, etc.) <br> - Analyst: Supervisor with read-only access <br> - Counsellor: Call center employee or equivalent who will follow up with the patient; can view and update Overdue and 48 Hour tabs
+| **Admin**                 | Role with access to the back-end dashboard <br> _Roles:_ <br> - Owner: Tech team; can invite Admins, create facilities <br> - Organization Owner: Has Owner privileges for an Organization excluding Counsellor view <br> - Supervisor: CVHO / STS (registration approvals, etc.) <br> - Analyst: Supervisor with read-only access <br> - Counsellor: Call center employee or equivalent who will follow up with the patient; can view and update Overdue and 48 Hour tabs
 | **Blood Pressure (BP)**   | Combination of Systolic and Diastolic BP readings in mm Hg <br> Recorded as Systolic/Diastolic Ex. 120/80
 | **BP medicines**          | Name(s) and dosage(s) of medication currently prescribed to a patient
 | **BP passport**           | Physical ID provided to the patient
@@ -16,5 +16,6 @@
 | **Organization**          | One or more facility groups that are part of a single administrative unit
 | **Nurse**                 | Primary user of Simple.org app <br> Other users of app may be doctors, and other healthcare professionals
 | **Protocol**              | Name(s) and dosage(s) of medication recommended to be prescribed to a patient based on their current BP and BP history <br> Protocols are recommended by the World Health Organisation (WHO)
+| **Patient log**           | List of all patients with a BP recorded in that facility <br> Displayed on the nurses' phones
 | **Security PIN**          | 4 digit PIN used by the Nurse to login to the app <br> Created by Admin and shared with the Nurse
 | **User**                  | User of Simple.org app <br> May be nurses, doctors, or other healthcare professionals
