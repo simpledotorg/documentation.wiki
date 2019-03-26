@@ -1,6 +1,7 @@
 | Term        | Description                                                     |
 | ----------- | ----------------------------------------------------------------|
 | CHC         | Community Health Centre
+| CHO         | Community Health Officer
 | CVHO        | Cardio Vascular Health Officer
 | ICMR        | Indian Council of Medical Research
 | IHCI        | Indian Hypertension Control Initiative 
@@ -15,3 +16,4 @@
 | UPHC        | Urban Primary Health Center
 | USAD        | Urban Slum Area Dispensary
 | WHO         | World Health Organization 
+
