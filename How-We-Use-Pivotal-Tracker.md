@@ -44,16 +44,21 @@
 - [Design] Click on "Finish" when you have completed the design for a story 
 
 ### Deliver
-- Click on "Deliver" when the PR is reviewed _and_ merged to staging
+- Click on "Deliver" when the PR is reviewed _and_ merged to sandbox
+- [Design] Click on "Deliver" when the designs have been reviewed
+
+### Test (QA)
+- Click on "add review", select Test (QA) and add a reviewer
+- Select "Pass" if QA passed
+- Select "Revise" if QA failed
 - [Design] Click on "Deliver" when the designs have been reviewed
 
 ### Accept
-- Click on "Accept" if QA passed on the staging app
-- This indicates that the story is ready for production
+- Click on "Accept" if the story is seen on demo and the behaviour is as expected
 - [Design] Engineer to click on "Accept" when the designs can be implemented
 
 ### Reject
-- Click on "Reject" if QA failed on the staging app 
+- Click on "Reject" if QA failed on the demo app 
 - Explain why QA failed
 - This needs to be fixed and QA'd before it is ready to be pushed to prod
 - [Design] Engineer to click on "Reject" if the design cannot be implemented; explain why 
