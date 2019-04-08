@@ -19,5 +19,5 @@
 | **Nurse**                 | Primary user of Simple.org app <br> Other users of app may be doctors, and other healthcare professionals
 | **Protocol**              | Name(s) and dosage(s) of medication recommended to be prescribed to a patient based on their current BP and BP history <br> Protocols are recommended by the World Health Organisation (WHO)
 | **Patient log**           | List of all patients with a BP recorded in that facility <br> Displayed on the nurses' phones
-| **Security PIN**          | 4 digit PIN used by the Nurse to login to the app <br> Created by Admin and shared with the Nurse
+| **Security PIN**          | 4 digit PIN used by the Nurse to login to the app
 | **User**                  | User of Simple.org app <br> May be nurses, doctors, or other healthcare professionals
