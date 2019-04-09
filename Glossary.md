@@ -13,7 +13,7 @@
 | **Facility group**        | Group of one or more facilities <br> Users within a facility group sync patient data amongst themselves <br> Users outside a facility group do not sync data amongst themselves
 | **Follow up list**        | List of all patients who have missed their appointment (including ones without a phone number) <br> Displayed on the web dashboard
 | **ICMR**                  | [Indian Council of Medical Research](https://en.wikipedia.org/wiki/Indian_Council_of_Medical_Research)
-| **IHMI**                  | Indian Hypertension Management Initiative 
+| **IHMI**                  | [Indian Hypertension Management Initiative](http://pib.nic.in/newsite/PrintRelease.aspx?relid=173938) 
 | **Overdue list**          | List of patients who have a phone number and who have missed their appointment <br> Displayed on the nurses' phone
 | **Organization**          | One or more facility groups that are part of a single administrative unit
 | **Nurse**                 | Primary user of Simple.org app <br> Other users of app may be doctors, and other healthcare professionals
