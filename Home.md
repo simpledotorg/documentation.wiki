@@ -1,11 +1,4 @@
-# Helpful Information
-- [Acronyms](https://github.com/simpledotorg/documentation/wiki/Acronyms)
-- [Glossary](https://github.com/simpledotorg/documentation/wiki/Glossary)
-- [How we use Pivotal Tracker](https://github.com/simpledotorg/documentation/wiki/How-We-Use-Pivotal-Tracker)
-- [How we handle bugs during field tests](https://github.com/simpledotorg/documentation/wiki/How-We-Handle-Bugs-During-Field-Tests)
-
-# System Design
-- [Major user and system flows](https://github.com/simpledotorg/documentation/wiki/Major-Flows)
+This content has been moved to our docs site: [Simple Docs](https://app.gitbook.com/@simpledotorg/s/docs/)
 
 ## Guides
 - Audit Logs
